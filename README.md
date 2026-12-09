@@ -1,4 +1,4 @@
-# scccvibecoding
+# Supply Chain OS
 PcTX Space is an AI-powered supply chain platform integrating risk monitoring, network visibility, supplier intelligence, inventory planning, logistics and scenario simulation to help businesses anticipate disruptions, make data-driven decisions and improve resilience, efficiency and customer service.
 
 Developed a prototype using vibe coding, based on a hypothetical disruption in the supply of semiconductor controllers from Taiwan. This real-world scenario helps illustrate how the six sections of the solution work together to provide an integrated view of supply chain risks and their potential impact.
