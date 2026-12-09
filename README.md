@@ -46,3 +46,31 @@ The dashboard also evaluates whether a new distribution center in Hyderabad coul
 # Value Proposition:
 Helps businesses understand their supply chain dependencies and make better network planning decisions.
 
+# 3. Supplier Intelligence - Finding the right suppliers
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/30adeee3-86ea-44e9-9f10-996a039f95d1" />
+
+# What does it do?
+Not all suppliers are equally reliable. Some offer lower prices, while others provide better quality, faster delivery or more dependable supply.
+Supplier Intelligence evaluates suppliers using different parameters, such as:
+- Reliability: Do they deliver on time?
+- Capacity: Can they supply the required quantity?
+- Lead time: How quickly can they deliver?
+- Cost: Are they commercially competitive?
+- Resilience: Can they continue supplying during disruptions?
+It helps procurement teams identify the most suitable supplier rather than simply choosing the cheapest one.
+
+# Example
+A company needs 18,400 semiconductor controllers.
+
+The dashboard compares three suppliers:
+Supplier	Location	Reliability	Lead time
+ABC Micro Systems	Malaysia	96%	18 days
+Formosa Components	Taiwan	98%	14 days
+Osaka Precision	Japan	99%	21 days
+
+Although Formosa has a shorter lead time, it is still exposed to the Taiwan disruption.
+
+ABC Micro Systems becomes the preferred alternative because it offers a good balance of reliability, available capacity and geographic diversification.
+
+# Value Proposition:
+Helps procurement teams make smarter sourcing decisions and reduce dependence on a single supplier or geography.
