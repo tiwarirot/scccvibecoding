@@ -20,6 +20,7 @@ The dashboard recommends shifting 35% of the supply to a qualified Malaysian sup
 Helps leadership understand what is happening, what matters most and where immediate action is required.
 
 # 2. Global Network Digital Twin - A virtual map of your supply chain
+<img width="2400" height="1360" alt="image" src="https://github.com/user-attachments/assets/0e64482f-7835-4d30-9804-56946d1d25c6" />
 
 # What does it do?
 A Digital Twin is essentially a virtual representation of your real-world supply chain.
