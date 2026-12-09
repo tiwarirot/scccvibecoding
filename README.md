@@ -15,4 +15,5 @@ Imagine a company depends heavily on Taiwan for semiconductor controllers. Due t
 - Risk of production delays and customer delivery failures.
 The dashboard recommends shifting 35% of the supply to a qualified Malaysian supplier and expediting two weeks of safety stock.
 
-# Value Proposition: Helps leadership understand what is happening, what matters most and where immediate action is required.
+# Value Proposition: 
+Helps leadership understand what is happening, what matters most and where immediate action is required.
