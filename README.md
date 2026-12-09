@@ -7,10 +7,12 @@ Developed a prototype using vibe coding, based on a hypothetical disruption in t
 What does it do?
 Think of this as the control room of the entire supply chain. It gives business leaders one place to see what is happening across suppliers, factories, warehouses, transportation and customer demand.
 Instead of checking multiple reports, managers can quickly identify the biggest problems, understand their financial impact and decide what needs immediate attention.
+
 # Example:
 Imagine a company depends heavily on Taiwan for semiconductor controllers. Due to a disruption, the company identifies:
 - 21 products potentially affected.
 - $24.6 million in revenue exposure.
 - Risk of production delays and customer delivery failures.
 The dashboard recommends shifting 35% of the supply to a qualified Malaysian supplier and expediting two weeks of safety stock.
+
 # Value Proposition: Helps leadership understand what is happening, what matters most and where immediate action is required.
