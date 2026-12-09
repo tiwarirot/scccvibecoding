@@ -63,10 +63,7 @@ It helps procurement teams identify the most suitable supplier rather than simpl
 A company needs 18,400 semiconductor controllers.
 
 The dashboard compares three suppliers:
-Supplier	Location	Reliability	Lead time
-ABC Micro Systems	Malaysia	96%	18 days
-Formosa Components	Taiwan	98%	14 days
-Osaka Precision	Japan	99%	21 days
+<img width="988" height="187" alt="image" src="https://github.com/user-attachments/assets/2c164d54-0f9d-4aaf-8a19-9799f9292784" />
 
 Although Formosa has a shorter lead time, it is still exposed to the Taiwan disruption.
 
